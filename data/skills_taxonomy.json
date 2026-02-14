@@ -1,0 +1,17 @@
+{
+    "programming":{
+        "Python":["python"],
+        "SQL":["sql"],
+        "Java":["java"]
+    },
+    "Data Tools":{
+        "Power BI":["power bi","powerbi"],
+        "Tableau":["tableau"]
+    },
+    
+    "Cloud":{
+        "Azure":["azure","microsoft azure"],
+        "AWS":["aws","amazon web services"]
+    }
+    
+}
